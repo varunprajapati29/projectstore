@@ -1,0 +1,73 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.navbar ul {
+    list-style: none;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    display: inline;
+    margin-left: 15px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    float: left;
+}
+
+.images-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.image-box {
+    margin-bottom: 30px;
+}
+
+.image-box img {
+    width: 60%;
+}
+
+.image-box button {
+    padding: 5px 15px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+
+.video-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.video-section video {
+    width: 250px;
+    margin: 10px;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

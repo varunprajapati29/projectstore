@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Form</title>
+</head>
+<body>
+
+    <h2>Payment Details</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <!-- Address -->
+        <label>Address:</label><br>
+        <input type="text" name="address" required>
+        <br><br>
+
+        <!-- Pincode -->
+        <label>Pincode:</label><br>
+        <input type="number" name="pincode" required>
+        <br><br>
+
+        <!-- Mode of Payment -->
+        <label>Mode of Payment:</label><br>
+        <select name="payment" required>
+            <option value="">Select Payment Mode</option>
+            <option value="cash">Card</option>
+            <option value="upi">UPI</option>
+        </select>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Make Payment</button>
+
+    </form>
+
+</body>
+</html>
